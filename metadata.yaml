@@ -1,9 +1,9 @@
-name: astrbot_plugin_quote_recall
+name: astrbot_plugin_let_me_quote_and_recall
 display_name: 自动引用与联动撤回
 desc: 为 QQ 官方和 Discord 回复添加引用，Discord 支持关联撤回
-version: 0.1.0
+version: 0.1.1
 author: VincentZyu
-repo: https://github.com/VincentZyu233/astrbot_plugin_quote_recall
+repo: https://github.com/VincentZyu233/astrbot_plugin_let_me_quote_and_recall
 astrbot_version: ">=4.30,<5"
 support_platforms:
   - qq_official

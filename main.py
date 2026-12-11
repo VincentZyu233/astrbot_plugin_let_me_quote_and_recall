@@ -8,7 +8,7 @@ from astrbot.api.message_components import Reply
 from astrbot.api.star import Context, Star, register
 
 
-@register('astrbot_plugin_quote_recall', 'VincentZyu', '为回复添加引用并在支持的平台联动撤回', '0.1.0')
+@register('astrbot_plugin_let_me_quote_and_recall', 'VincentZyu', '为回复添加引用并在支持的平台联动撤回', '0.1.1')
 class QuoteRecall(Star):
     def __init__(self, context: Context, config: AstrBotConfig):
         super().__init__(context)
