@@ -12,6 +12,12 @@ Discord 映射仅保存在内存，默认保留 300 秒、最多 1000 个原消�
 
 QQ 官方提供[群消息撤回接口](https://bot.q.qq.com/wiki/develop/api-v2/server-inter/message/send-receive/reset.html)，允许机器人撤回自己发送的两分钟内消息。但官方群聊事件列表未列出群成员撤回消息的通知，因此当前无法根据用户撤回自动触发该接口；频道的 `MESSAGE_DELETE` 不是群聊撤回通知。
 
+## 效果预览
+
+QQ 群聊中，机器人回复会引用触发消息；原消息撤回后，机器人的回复仍会保留。
+
+![QQ 群聊引用回复预览](preview/preview.qq.png)
+
 ## 配置
 
 在 AstrBot 插件设置中可调整 `enable_quote`、`auto_recall`、`ttl_seconds`、`max_entries`。支持 AstrBot 4.30.x；请在测试群验证平台行为。
