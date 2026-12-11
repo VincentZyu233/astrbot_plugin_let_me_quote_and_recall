@@ -1,0 +1,6 @@
+{
+  "enable_quote": {"description": "为支持的平台回复添加引用", "type": "bool", "default": true},
+  "auto_recall": {"description": "Discord 原消息删除时联动撤回", "type": "bool", "default": true},
+  "ttl_seconds": {"description": "关联保留时间（秒）", "type": "int", "default": 300},
+  "max_entries": {"description": "最大关联数", "type": "int", "default": 1000}
+}
